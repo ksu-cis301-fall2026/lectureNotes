@@ -12,6 +12,7 @@ def mult(x: Z, y: Z): Z = {
   //what should we require?
   //what should we ensure?
   Contract(
+
     Requires( y >= 0 ),
     Ensures( Res[Z] == x*y )
   )
