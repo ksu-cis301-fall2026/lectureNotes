@@ -1,11 +1,14 @@
+
 Draw a circuit for the following propositional logic statement:
 
 (p V q) ^ (¬p V ¬r)
 
-
+(**see circuit.png file for solution**)
 
 
 
 Draw a parse tree for the following propositional logic statement:
 
 p V q ^ r → ¬p
+
+(**see parse.png file for solution**)
